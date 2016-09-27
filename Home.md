@@ -12,4 +12,5 @@ This wiki will outline the development process and artifacts involved in this pr
 7. Make **only** the designed interaction possible
 8. **Stop** coding
 8. Test
-9. Rinse and repeat
+9. Validate the prototype with users
+10. Rinse and repeat
