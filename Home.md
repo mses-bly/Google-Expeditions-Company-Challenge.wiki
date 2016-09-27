@@ -9,7 +9,7 @@ This wiki will outline the development process and artifacts involved in this pr
 4. Mock up the interface
 5. Gather Assets
 6. Start coding
-7. Make **only** the designed interaction possible
+7. Implement **only** the designed interaction
 8. **Stop** coding
 8. Test
 9. Validate the prototype with users
