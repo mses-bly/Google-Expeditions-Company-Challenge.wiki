@@ -1,5 +1,5 @@
 # Welcome to the Google Expeditions Company Challenge wiki!
-This document will outline
+This document will outline the development process and artifacts involved in this project.
 ***
 
 ##  Design & Development Plan
