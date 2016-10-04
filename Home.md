@@ -19,7 +19,7 @@ This wiki will outline the development process and artifacts involved in this pr
 
 | Who                                                                                                     | How                            | When                                     |
 |---------------------------------------------------------------------------------------------------------|--------------------------------|------------------------------------------|
-| Project Team                                                                                            | Standups                       | Every Monday at around 8:30 PM           |
-| Shawn Buessing (Company Champion)                                                                       | Present our latest artifacts   | Every Friday at 8:30 AM                  |
+| Project Team                                                                                            | Standups                       | Every Monday at 8:30 PM           |
+| Shawn Buessing (Company Champion)                                                                       | Present our latest artifacts   | Every Friday at 9:00 AM                  |
 | Subject matter experts (Cornell Tech students with  knowledge of chemistry and  previous VR experience) | Have them try a  new prototype | Whenever we have a new pivot to validate |
-| Teacher at a local school                                                                               | Demo the prototype             | Once in the semester  (possibly never)   |
+| Teacher and students at a local school                                                                               | Demo the prototype             | As needed during the semester     |
