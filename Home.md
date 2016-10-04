@@ -15,6 +15,8 @@ This wiki will outline the development process and artifacts involved in this pr
 9. Validate the prototype with users
 10. Rinse and repeat
 
+## Stakeholder Touchpoints
+
 | Who                                                                                                     | How                            | When                                     |
 |---------------------------------------------------------------------------------------------------------|--------------------------------|------------------------------------------|
 | Project Team                                                                                            | Standups                       | Every Monday at around 8:30 PM           |
