@@ -1,5 +1,9 @@
 # Welcome to the Google Expeditions Company Challenge wiki!
-This wiki will outline the development process and artifacts involved in this project.
+
+**Narrative:** Without assessment, there is no way to know whether students have truly gained knowledge through the VR worlds and exercises that they use.
+
+**Wedge:** We're closing the loop on learning by providing students and teachers a way to measure information retention through interactive learning exercises in VR.
+
 ***
 
 ##  Design & Development Plan
