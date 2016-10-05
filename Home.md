@@ -1,6 +1,6 @@
 # Welcome to the Google Expeditions Company Challenge wiki!
 
-**Narrative:** Without assessment, there is no way to know whether students have truly gained knowledge through the VR worlds and exercises that they use.
+**Narrative:** Without assessment, there is no way to know whether students have truly gained knowledge through the educational VR experiences and exercises.
 
 **Wedge:** We're closing the loop on learning by providing students and teachers a way to measure information retention through interactive learning exercises in VR.
 
