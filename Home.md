@@ -2,7 +2,7 @@
 
 **Narrative:** Without assessment, there is no way to know whether students have truly gained knowledge through their educational VR experiences and exercises.
 
-**Wedge:** We're closing the loop on the iterative learning process (learn -> try -> assess) by providing students and teachers a way to measure information retention during interactive learning exercises in VR.
+**Wedge:** We're closing the loop on the iterative learning process (learn -> try -> assess) by providing students a way to visually apply what they learn and teachers a way to measure information retention using interactive learning exercises in VR.
 
 ***
 
