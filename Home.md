@@ -34,7 +34,7 @@
 ### Log 1
 
 | User   | Rating (1-5) | Key Findings                                                                                                                                                                                          |
-|--------|--------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|----------|--------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | User 1 | 2.5          | Fun, but it doesn't look like real water. It should transform into water so that I can know that I made water.                                                                                        |
 | User 2 | 3            | Moving my head is inconvenient. I would rather move things with my hands.                                                                                                                             |
 | User 3 | 4            | I should understand how to select and move things around without being told. It felt more like I was holding a point-and-shoot camera than a VR device.                                               |
